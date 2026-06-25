@@ -1,0 +1,2 @@
+﻿status,reason
+skipped,reference based odds ratio requires LogisticRegression with onehot_drop='first'

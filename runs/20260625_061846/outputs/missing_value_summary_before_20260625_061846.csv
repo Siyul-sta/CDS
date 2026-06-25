@@ -1,0 +1,13 @@
+﻿data,column,missing_count,missing_rate
+test,bmi,38,0.038
+test,hdl_cholesterol_mg_dl,31,0.031
+test,ldl_cholesterol_mg_dl,19,0.019
+test,hba1c,16,0.016
+test,avg_glucose_level_mg_dl,14,0.014
+test,triglycerides_mg_dl,14,0.014
+train,bmi,218,0.0545
+train,ldl_cholesterol_mg_dl,110,0.0275
+train,hdl_cholesterol_mg_dl,105,0.02625
+train,triglycerides_mg_dl,87,0.02175
+train,hba1c,56,0.014
+train,avg_glucose_level_mg_dl,40,0.01

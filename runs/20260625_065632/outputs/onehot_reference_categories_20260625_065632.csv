@@ -1,0 +1,5 @@
+﻿variable,onehot_drop,reference_or_dropped_category,categories_seen_in_train_fit
+gender,None,None(drop=None),Female|Male
+chest_pain_type,None,None(drop=None),Atypical_Angina|Non_anginal_Pain|None|Typical_Angina
+smoking_status,None,None(drop=None),Current|Former|Never|Unknown
+physical_activity_level,None,None(drop=None),High|Low|Moderate

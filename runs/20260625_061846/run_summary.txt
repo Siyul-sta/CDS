@@ -1,0 +1,23 @@
+실행 시작 시간: 2026-06-25T06:18:46
+실행 종료 시간: 2026-06-25T06:20:38
+이번 실행 ID: 20260625_061846
+최종 모델: LogisticRegression
+최종 threshold 전략: best_f1
+최종 threshold: 0.6000
+
+주요 holdout 성능:
+- Accuracy: 0.8612
+- Precision: 0.7650
+- Recall: 0.7617
+- F1-score: 0.7633
+- ROC-AUC: 0.9214
+- PR-AUC: 0.8542
+
+이번 실행 결과 폴더:
+C:\Users\LG\OneDrive\Desktop\high_risk_project\runs\20260625_061846
+
+최신 결과 폴더:
+C:\Users\LG\OneDrive\Desktop\high_risk_project\latest_outputs
+
+최종 submission 경로:
+C:\Users\LG\OneDrive\Desktop\high_risk_project\final_submission\submission_strict_fast_20260625_061846.csv

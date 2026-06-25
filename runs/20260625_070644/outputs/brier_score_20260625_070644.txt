@@ -1,0 +1,5 @@
+selected_experiment: baseline_plus_missing_indicators
+selected_model: LogisticRegression
+selected_threshold: 0.59000000
+final_holdout_brier_score: 0.11249979
+note: This Brier score is computed from the final selected model on holdout.

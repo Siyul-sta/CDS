@@ -1,0 +1,3 @@
+﻿total_count,prediction_label,count,rate,used_threshold,threshold_strategy
+1000,0,638,0.638,0.59,best_f1
+1000,1,362,0.362,0.59,best_f1

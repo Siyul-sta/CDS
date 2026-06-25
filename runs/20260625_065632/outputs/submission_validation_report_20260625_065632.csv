@@ -1,0 +1,7 @@
+﻿check,passed,detail
+row_count_equal,True,"submission=1000, sample=1000"
+patient_id_order_equal,True,patient_id order comparison
+columns_equal,True,"submission=['patient_id', 'high_risk'], sample=['patient_id', 'high_risk']"
+high_risk_binary,True,"[np.int64(0), np.int64(1)]"
+high_risk_no_missing,True,missing=0
+patient_id_no_duplicates,True,duplicates=0

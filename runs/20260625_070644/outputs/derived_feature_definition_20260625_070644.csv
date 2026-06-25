@@ -1,0 +1,11 @@
+﻿feature,type,definition
+bp_stage,categorical,systolic/diastolic blood pressure stage from row-wise thresholds
+bmi_category,categorical,"BMI category: underweight, normal, overweight, obese"
+glucose_category,categorical,"fasting glucose category: normal, prediabetes, diabetes_range"
+hba1c_category,categorical,"HbA1c category: normal, prediabetes, diabetes_range"
+metabolic_risk_count,numeric,row-wise count of metabolic risk flags
+non_hdl_cholesterol,numeric,total_cholesterol - hdl_cholesterol
+ldl_formula_expected,numeric,total_cholesterol - hdl_cholesterol - triglycerides / 5
+ldl_formula_gap,numeric,observed ldl - formula expected ldl
+heart_rate_reserve,numeric,max_heart_rate - resting_heart_rate
+chest_pain_present,numeric_binary,1 if chest_pain_type is not None/No_Chest_Pain

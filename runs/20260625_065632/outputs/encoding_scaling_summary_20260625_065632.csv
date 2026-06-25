@@ -1,0 +1,7 @@
+﻿step,fit_scope,description
+formula,row-wise no fit,공식 기반 결측치 우선 대체
+weighted_knn_imputer,fold train only,수치형+가중 범주형 기반 KNN 대체
+lower_clip,dictionary rule,하한값 클리핑
+feature_engineering,row-wise no target,의료 도메인 파생변수 생성
+onehot_encoding,fold train only,범주형 인코딩
+standard_scaling,fold train only,수치형 표준화

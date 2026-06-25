@@ -1,0 +1,12 @@
+# 보고서 작성 가이드 - 최종 모델 선택
+
+추가 보완 실험 결과 기존 모델보다 holdout F1과 Recall 조건이 개선되어 `class_weight_{0: 1.0, 1: 1.6}_best_f1` 설정을 최종 모델로 채택하였다.
+
+기존 최종 모델 성능: F1=0.7657, Recall=0.7787, Precision=0.7531, PR-AUC=0.8536
+최종 선택 모델 성능: F1=0.7699, Recall=0.8043, Precision=0.7383, PR-AUC=0.8532
+
+의료적 선별 목적에서는 Recall-oriented threshold를 별도 대안으로 제시할 수 있다.
+대안: experiment=class_weight_{0: 1.0, 1: 1.6}_best_f1, threshold=0.46, Recall=0.8043, F1=0.7699, Precision=0.7383
+
+Subgroup 한계점 문장 예시:
+`subgroup 분석 결과, age <40, age 40-54, hypertension_diagnosis=0, chest_pain_type=None 그룹에서 Recall이 상대적으로 낮았다. 이는 모델이 고령, 고혈압, 흉통 등 전형적인 위험 신호가 뚜렷한 고위험군은 잘 탐지하지만, 비전형적 고위험군은 일부 놓칠 수 있음을 의미한다. 따라서 실제 의료적 활용 시에는 모델 예측만으로 저위험 판정을 확정하기보다 임상적 판단과 추가 검사를 병행해야 한다.`

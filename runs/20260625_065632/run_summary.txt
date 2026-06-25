@@ -1,0 +1,32 @@
+실행 시작 시간: 2026-06-25T06:56:32
+실행 종료 시간: 2026-06-25T06:57:37
+이번 실행 ID: 20260625_065632
+최종 모델: LogisticRegression
+최종 threshold 전략: best_f1
+최종 threshold: 0.5900
+
+주요 holdout 성능:
+- Accuracy: 0.8600
+- Precision: 0.7531
+- Recall: 0.7787
+- F1-score: 0.7657
+- ROC-AUC: 0.9209
+- PR-AUC: 0.8536
+
+이번 실행 결과 폴더:
+C:\Users\LG\OneDrive\Desktop\high_risk_project\runs\20260625_065632
+
+최신 결과 폴더:
+C:\Users\LG\OneDrive\Desktop\high_risk_project\latest_outputs
+
+최종 submission 경로:
+C:\Users\LG\OneDrive\Desktop\high_risk_project\final_submission\submission_strict_fast_20260625_065632.csv
+
+3차 개선 실험 요약:
+- baseline F1: 0.7633
+- 최종 선택 실험: baseline_plus_missing_indicators
+- 최종 선택 사유: Baseline F1=0.7633, Recall=0.7617, PR-AUC=0.8542.
+Selected experiment=baseline_plus_missing_indicators, F1=0.7657, Recall=0.7787, PR-AUC=0.8536.
+선택된 실험은 baseline 대비 holdout F1이 낮아지지 않고 Recall 저하가 제한적이어서 최종 후보로 채택하였다.
+Calibration 비교에서 가장 낮은 Brier score는 isotonic 방식이었으나, F1/Recall 저하 가능성을 함께 고려하여 최종 제출 모델 채택 여부를 판단하였다.
+

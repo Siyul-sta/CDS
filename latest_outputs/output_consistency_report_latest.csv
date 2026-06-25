@@ -1,0 +1,8 @@
+﻿check,passed,detail
+best_f1_matches_final_f1,True,"best_f1=0.769857433808554, final_f1=0.769857433808554"
+best_recall_matches_final_recall,True,"best_recall=0.8042553191489362, final_recall=0.8042553191489362"
+brier_txt_matches_final_metrics,True,"brier_txt=0.10126226, final_brier=0.1012622644686633"
+holdout_predictions_cm_matches_best_metrics,True,"tn: best=498, holdout=498; fp: best=67, holdout=67; fn: best=46, holdout=46; tp: best=189, holdout=189"
+created_files_current_run_only,True,checked_files=117
+metadata_created_files_current_run_only,True,checked_files=119
+submission_validation_all_pass,True,"[{'check': 'row_count_equal', 'passed': True, 'detail': 'submission=1000, sample=1000'}, {'check': 'patient_id_order_equal', 'passed': True, 'detail': 'patient_id order comparison'}, {'check': 'columns_equal', 'passed': True, 'detail': ""submission=['patient_id', 'high_risk'], sample=['patient_id', 'high_risk']""}, {'check': 'high_risk_binary', 'passed': True, 'detail': '[np.int64(0), np.int64(1)]'}, {'check': 'high_risk_no_missing', 'passed': True, 'detail': 'missing=0'}, {'check': 'patient_id_no_duplicates', 'passed': True, 'detail': 'duplicates=0'}]"

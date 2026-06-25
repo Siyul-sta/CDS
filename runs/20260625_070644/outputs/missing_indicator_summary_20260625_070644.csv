@@ -1,0 +1,8 @@
+﻿indicator_feature,source_column,missing_count,missing_rate
+bmi_missing,bmi,218,0.0545
+hba1c_missing,hba1c,56,0.014
+avg_glucose_missing,avg_glucose_level_mg_dl,40,0.01
+ldl_missing,ldl_cholesterol_mg_dl,110,0.0275
+hdl_missing,hdl_cholesterol_mg_dl,105,0.02625
+triglycerides_missing,triglycerides_mg_dl,87,0.02175
+lab_missing_count,"bmi,hba1c,avg_glucose_level_mg_dl,ldl_cholesterol_mg_dl,hdl_cholesterol_mg_dl,triglycerides_mg_dl",573,0.14325

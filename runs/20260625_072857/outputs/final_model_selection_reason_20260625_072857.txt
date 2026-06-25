@@ -1,0 +1,4 @@
+Baseline F1=0.7633, Recall=0.7617, PR-AUC=0.8542.
+Selected experiment=baseline_plus_missing_indicators, F1=0.7657, Recall=0.7787, PR-AUC=0.8536.
+선택된 실험은 baseline 대비 holdout F1이 낮아지지 않고 Recall 저하가 제한적이어서 최종 후보로 채택하였다.
+Calibration 비교에서 가장 낮은 Brier score는 isotonic 방식이었으나, F1/Recall 저하 가능성을 함께 고려하여 최종 제출 모델 채택 여부를 판단하였다.

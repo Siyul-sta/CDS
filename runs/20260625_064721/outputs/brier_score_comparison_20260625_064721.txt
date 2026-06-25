@@ -1,0 +1,3 @@
+none: Brier=0.11207141, F1=0.7633, Recall=0.7617
+sigmoid: Brier=0.09776711, F1=0.7172, Recall=0.6043
+isotonic: Brier=0.09672190, F1=0.7092, Recall=0.5915

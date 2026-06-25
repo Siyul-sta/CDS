@@ -1,0 +1,4 @@
+﻿data,rows,columns,has_target
+train,4000,27,True
+test,1000,26,False
+sample_submission,1000,2,True

@@ -1,0 +1,5 @@
+selected_experiment: class_weight_{0: 1.0, 1: 1.6}_best_f1
+selected_model: LogisticRegression
+selected_threshold: 0.46000000
+final_holdout_brier_score: 0.10126226
+note: This Brier score is computed from the final selected model on holdout.

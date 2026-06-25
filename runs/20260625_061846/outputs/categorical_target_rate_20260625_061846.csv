@@ -1,0 +1,14 @@
+﻿feature,category,count,high_risk_rate
+chest_pain_type,Typical_Angina,506,0.6086956521739131
+chest_pain_type,Atypical_Angina,544,0.5018382352941176
+chest_pain_type,Non_anginal_Pain,256,0.40625
+chest_pain_type,None,2694,0.18262806236080179
+gender,Male,1963,0.2969943963321447
+gender,Female,2037,0.2916053019145803
+physical_activity_level,Low,1365,0.4256410256410256
+physical_activity_level,Moderate,1921,0.24986985944820406
+physical_activity_level,High,714,0.16246498599439776
+smoking_status,Unknown,127,0.3700787401574803
+smoking_status,Former,976,0.3668032786885246
+smoking_status,Current,858,0.34032634032634035
+smoking_status,Never,2039,0.23540951446787642
