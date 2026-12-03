@@ -1,6 +1,6 @@
 # Cardiovascular & Metabolic Risk Prediction
 
-**CDS Big Data Analytics Competition — Grand Prize (team project)**
+**CDS Big Data Analytics Competition — Top Excellence Award (최우수상, team project)**
 
 A supervised machine learning project for predicting cardiovascular and metabolic high-risk groups from structured clinical data. The emphasis is on statistical validation, interpretable classification, threshold selection and reproducible analysis rather than model complexity alone.
 
